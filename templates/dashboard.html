@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header>
+<h1>Admin Dashboard</h1>
+
+<nav>
+<a href="/">Home</a>
+<a href="/projects">Projects</a>
+<a href="/messages">Messages</a>
+<a href="/admin">Logout</a>
+</nav>
+</header>
+
+<section class="dashboard">
+    
+<h2>Profile Photo</h2>
+
+<form action="/upload_profile" method="POST" enctype="multipart/form-data">
+
+<input type="file" name="profile" required>
+
+<button type="submit">Upload Photo</button>
+
+</form>
+
+<br>
+
+<a href="/delete_profile">
+<button>Delete Photo</button>
+</a>
+
+
+<h2>Add New Project</h2>
+
+<form action="/add_project" method="POST">
+
+<input type="text" name="title" placeholder="Project Title" required>
+
+<textarea name="description" placeholder="Project Description"></textarea>
+
+<br><br>
+
+<button type="submit">Add Project</button>
+
+</form>
+
+<h2>Existing Projects</h2>
+
+{% for project in projects %}
+
+<div class="project-card">
+
+<h3>{{ project[1] }}</h3>
+
+<p>{{ project[2] }}</p>
+
+<a href="/delete_project/{{ project[0] }}">
+<button>Delete</button>
+</a>
+
+</div>
+
+{% endfor %}
+
+
+</section>
+
+</body>
+</html>

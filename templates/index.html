@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <h1>My Portfolio</h1>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/projects">Projects</a>
+        <a href="/contact">Contact</a>
+        <a href="/admin">Admin</a>
+    </nav>
+</header>
+<section class="hero">
+
+<img src="{{ url_for('static', filename='images/profile.jpg') }}"
+class="profile-pic"
+onerror="this.onerror=null;this.src='https://cdn-icons-png.flaticon.com/512/847/847969.png';">
+
+<div class="hero-content">
+<h2>Hello, I'm <span class="highlight">Sumathi Madhavan</span></h2>
+
+<p>
+A passionate web developer interested in building modern web
+applications using Python, Flask, and MySQL.
+</p>
+
+<a href="/projects">
+<button class="main-btn">View My Projects</button>
+</a>
+
+</div>
+
+</section>
+
+<!-- TECH STACK SECTION -->
+<section class="tech">
+
+<h2>My Tech Stack</h2>
+
+<div class="tech-container">
+
+<div class="tech-card">
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png">
+<p>Python</p>
+</div>
+
+<div class="tech-card">
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968342.png">
+<p>HTML</p>
+</div>
+
+<div class="tech-card">
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968242.png">
+<p>CSS</p>
+</div>
+
+<div class="tech-card">
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968313.png">
+<p>MySQL</p>
+</div>
+
+<div class="tech-card">
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968705.png">
+<p>Flask</p>
+</div>
+
+</div>
+
+</section>
+<section class="about-preview">
+
+<h2>About Me</h2>
+
+<p>
+I am a computer science student passionate about software development
+and problem solving. I enjoy building full-stack applications and
+learning new technologies that help create efficient and scalable systems.
+</p>
+
+<a href="/about">
+<button class="secondary-btn">Learn More</button>
+</a>
+
+</section>
+<footer>
+
+<h3>Connect With Me</h3>
+
+<div class="social-links">
+
+<a href="https://github.com/yourgithub" target="_blank">
+<img src="https://cdn-icons-png.flaticon.com/512/733/733553.png">
+</a>
+
+<a href="https://linkedin.com/in/yourlinkedin" target="_blank">
+<img src="https://cdn-icons-png.flaticon.com/512/174/174857.png">
+</a>
+
+<a href="mailto:yourmail@gmail.com">
+<img src="https://cdn-icons-png.flaticon.com/512/732/732200.png">
+</a>
+
+</div>
+
+<p>© 2026 My Portfolio Website</p>
+
+</footer>
+
+</body>
+</html>

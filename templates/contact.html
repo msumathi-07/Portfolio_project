@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Me</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Contact Me</h1>
+
+<nav>
+<a href="/">Home</a>
+<a href="/about">About</a>
+<a href="/projects">Projects</a>
+<a href="/contact">Contact</a>
+</nav>
+
+</header>
+
+
+<section class="contact-section">
+
+<h2>Send a Message</h2>
+
+{% if success %}
+<p style="color:green; font-weight:bold;">
+✅ Message Sent Successfully!
+</p>
+{% endif %}
+
+<form method="POST">
+
+<input type="text" name="name" placeholder="Enter your name" required>
+
+<input type="email" name="email" placeholder="Enter your email" required>
+
+<textarea name="message" placeholder="Type your message here..." required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+</body>
+</html>

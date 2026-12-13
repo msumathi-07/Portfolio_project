@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Projects</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header>
+
+<h1>My Projects</h1>
+
+<nav>
+<a href="/">Home</a>
+<a href="/about">About</a>
+<a href="/projects">Projects</a>
+<a href="/contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="projects-section">
+
+{% for project in projects %}
+
+<div class="project-card">
+
+<h3>{{ project[1] }}</h3>
+
+<p>{{ project[2] }}</p>
+
+</div>
+
+{% endfor %}
+
+</section>
+
+</body>
+</html>

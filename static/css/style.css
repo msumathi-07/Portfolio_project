@@ -1,0 +1,301 @@
+/* ---------------- GENERAL PAGE STYLE ---------------- */
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+padding:0;
+background:linear-gradient(135deg,#4facfe,#00f2fe);
+color:#333;
+text-align:center;
+}
+
+/* ---------------- HEADER ---------------- */
+
+header{
+background:#1e1e2f;
+color:white;
+padding:20px;
+}
+
+header h1{
+margin:0;
+}
+
+/* ---------------- NAVIGATION ---------------- */
+
+nav{
+margin-top:10px;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-size:18px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#00f2fe;
+}
+
+/* ---------------- HERO SECTION ---------------- */
+
+.hero{
+padding:80px 20px;
+background:linear-gradient(120deg,#0077ff,#00c6ff);
+color:white;
+}
+
+.hero-content{
+max-width:700px;
+margin:auto;
+}
+
+.highlight{
+color:#ffd700;
+}
+
+/* ---------------- BUTTONS ---------------- */
+
+button{
+background:#0077ff;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#0056cc;
+}
+
+/* ---------------- MAIN BUTTON ---------------- */
+
+.main-btn{
+background:white;
+color:#0077ff;
+font-weight:bold;
+padding:12px 25px;
+border-radius:25px;
+border:none;
+}
+
+.main-btn:hover{
+background:#ffd700;
+color:black;
+}
+
+/* ---------------- SECONDARY BUTTON ---------------- */
+
+.secondary-btn{
+background:#0077ff;
+color:white;
+padding:10px 20px;
+border:none;
+border-radius:20px;
+}
+
+/* ---------------- ABOUT SECTION ---------------- */
+
+.about-preview{
+padding:50px;
+background:white;
+}
+
+.about-preview p{
+max-width:700px;
+margin:auto;
+font-size:18px;
+line-height:1.6;
+}
+
+/* ---------------- TECH STACK ---------------- */
+
+.tech{
+padding:50px;
+background:#f4f4f4;
+}
+
+.tech-container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+}
+
+.tech-card{
+background:white;
+padding:20px;
+width:130px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.tech-card:hover{
+transform:scale(1.05);
+}
+
+.tech-card img{
+width:50px;
+}
+
+/* ---------------- CONTACT FORM ---------------- */
+
+.contact-section{
+background:#f4f8ff;
+padding:50px;
+}
+
+form{
+background:white;
+padding:30px;
+width:40%;
+margin:auto;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+input, textarea{
+width:90%;
+padding:10px;
+margin:10px;
+border-radius:5px;
+border:1px solid #ccc;
+font-size:15px;
+}
+
+/* ---------------- ADMIN LOGIN ---------------- */
+
+.login-box{
+background:white;
+width:350px;
+margin:80px auto;
+padding:30px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.login-box h2{
+margin-bottom:20px;
+}
+
+/* ---------------- DASHBOARD ---------------- */
+
+.dashboard{
+background:#f8f9fa;
+padding:40px;
+}
+
+/* ---------------- PROJECTS PAGE ---------------- */
+
+.projects-section{
+background:#e8f7ff;
+padding:40px;
+}
+
+/* ---------------- PROJECT CARD ---------------- */
+
+.project-card{
+background:white;
+width:60%;
+margin:20px auto;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.project-card h3{
+color:#0077ff;
+}
+
+/* ---------------- SOCIAL LINKS ---------------- */
+
+.social-links{
+margin:20px;
+}
+
+.social-links img{
+width:35px;
+margin:10px;
+transition:0.3s;
+}
+
+.social-links img:hover{
+transform:scale(1.2);
+}
+
+/* ---------------- MESSAGES PAGE ---------------- */
+
+.messages-section{
+padding:40px;
+background:#f4f8ff;
+}
+
+table{
+width:80%;
+margin:auto;
+border-collapse:collapse;
+background:white;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+th,td{
+padding:12px;
+border:1px solid #ddd;
+}
+
+th{
+background:#0077ff;
+color:white;
+}
+
+tr:nth-child(even){
+background:#f2f2f2;
+}
+
+tr:hover{
+background:#eaf4ff;
+}
+.profile-placeholder{
+width:60px;
+height:60px;
+border-radius:50%;
+background:white;
+color:#0077ff;
+font-size:22px;
+font-weight:bold;
+display:flex;
+align-items:center;
+justify-content:center;
+margin:10px auto;
+box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+.project-card{
+background:white;
+width:80%;
+margin:20px auto;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+animation:fadeInUp 0.8s ease;
+}
+.profile-pic{
+width:90px;
+height:90px;
+border-radius:50%;
+object-fit:cover;
+margin:20px auto;
+display:block;
+}
+/* ---------------- FOOTER ---------------- */
+
+footer{
+background:#1e1e2f;
+color:white;
+padding:30px;
+margin-top:40px;
+}
